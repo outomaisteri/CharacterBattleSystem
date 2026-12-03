@@ -3,7 +3,7 @@ Stripped, code only showcase of a data-driven character battle system
 
 ---
 
-Code from a personal hobby project, slightly modified and stripped down for showcase purposes:
+Code from a IN-PROGRESS personal hobby project, slightly modified and stripped down for showcase purposes:
 
 Fully data-driven, head-to-head turn-based battle system. Selectable human vs pre-set monster. Player activates skills from UI, skills affect character statistics, statistics can trigger further automatic skills. Core logic and visual display are run separately via events.
 
